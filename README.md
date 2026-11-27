@@ -22,7 +22,7 @@ Da puddletag 2.5.0 im Flatpak-Paket Benutzer-Plugins im Namespace `puddlestuff.p
 
 ### 1. Repository klonen oder ZIP herunterladen
 ```bash
-git clone https://github.com
+git clone https://github.com/Mohammad049-mm/puddletag-Music-Tag-Sources-Plugin.git
 cd puddletag-music-sources
 ```
 *(ZIP-Datei entpacken.)*
