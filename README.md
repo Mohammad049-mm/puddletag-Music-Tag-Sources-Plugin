@@ -17,21 +17,22 @@ Eine kostenlose Erweiterung für puddletag (ab Version 2.5.0). Sie lädt Song-In
 
 ## Einrichtung (Flatpak)
 
-
-
-1. Lade das Projekt herunter und wechsle in den richtigen Ordner:
+1. Lade das Projekt herunter und wechsle in den Ordner:
 ```bash
 git clone https://github.com
 cd puddletag-Music-Tag-Sources-Plugin
 ```
 
-2. Entpacke bei Bedarf die ZIP-Datei :
+2. Erstelle das Flatpak-Plugin-Verzeichnis (falls noch nicht vorhanden) und entpacke die ZIP-Datei direkt dorthin:
 ```bash
-unzip puddletag-music-sources.zip
-
+mkdir -p ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/
+unzip puddletag-music-sources.zip -d ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/
 ```
 
 3. Öffne puddletag, gehe zu **Bearbeiten -> Einstellungen -> Plugins** und setze den Haken bei **Musixmatch Tag Source** (dieser interne Name wird aktuell noch genutzt). Starte das Programm danach neu.
+
+
+4. Öffne puddletag, gehe zu **Bearbeiten -> Einstellungen -> Plugins** und setze den Haken bei **Musixmatch Tag Source** (dieser interne Name wird aktuell noch genutzt). Starte das Programm danach neu.
 
 ## Manuelle Einrichtung (Standard-Paket)
 
