@@ -27,13 +27,7 @@ cd puddletag-music-sources
 ```
 *(Alternativ die Release-ZIP-Datei entpacken.)*
 
-### 2. Installations-Skript ausführen
-```bash
-chmod +x install.sh
-./install.sh
-```
-
-### 3. Plugin in puddletag aktivieren
+### 2. Plugin in puddletag aktivieren
 1. Starte **puddletag** (`flatpak run net.puddletag.puddletag`).
 2. Öffne **Bearbeiten -> Einstellungen -> Plugins** (*Edit -> Preferences -> Plugins*).
 3. Setze das Häkchen bei **Musixmatch Tag Source** und klicke auf **OK**.
@@ -44,8 +38,10 @@ chmod +x install.sh
 ## 🛠️ Manuelle Installation (Standard Linux-Installation / `dnf`)
 
 Falls puddletag nicht als Flatpak, sondern direkt über den Paketmanager (`sudo dnf install puddletag`) installiert wurde:
-
+~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/ 
 1. Kopiere den Ordner `musixmatch/` nach `~/.local/share/puddletag/plugins/`.
+   nach `~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/`.
+   
 2. Prüfe mit `python3 -c "import site; print(site.getusersitepackages())"` deinen Benutzer-`site-packages`-Ordner und lege dort die `usercustomize.py` an, die `puddlestuff.plugins.` auf `~/.local/share/puddletag/plugins` verweist.
 3. Aktiviere das Plugin unter **Bearbeiten -> Einstellungen -> Plugins** und starte puddletag neu.
 
