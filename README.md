@@ -25,7 +25,7 @@ Da puddletag 2.5.0 im Flatpak-Paket Benutzer-Plugins im Namespace `puddlestuff.p
 git clone https://github.com
 cd puddletag-music-sources
 ```
-*(Alternativ die Release-ZIP-Datei entpacken.)*
+*(ZIP-Datei entpacken.)*
 
 ### 2. Plugin in puddletag aktivieren
 1. Starte **puddletag** (`flatpak run net.puddletag.puddletag`).
