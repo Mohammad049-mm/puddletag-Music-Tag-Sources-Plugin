@@ -34,7 +34,7 @@ unzip puddletag-music-sources.zip -d ~/.var/app/net.puddletag.puddletag/data/pud
 
 4. Öffne puddletag, gehe zu **Bearbeiten -> Einstellungen -> Plugins** und setze den Haken bei **Musixmatch Tag Source** (dieser interne Name wird aktuell noch genutzt). Starte das Programm danach neu.
 
-## Manuelle Einrichtung (Standard-Paket)
+##Einrichtung (Standard-Paket)
 
 Falls du puddletag direkt über deine Paketverwaltung installiert hast:
 
