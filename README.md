@@ -38,9 +38,14 @@ unzip puddletag-music-sources.zip -d ~/.var/app/net.puddletag.puddletag/data/pud
 
 Falls du puddletag direkt über deine Paketverwaltung installiert hast:
 
-1. Entpacke die Dateien in das Verzeichnis `~/.local/share/puddletag/plugins/`.
-2. Verweise in der Datei `usercustomize.py` deines Python-Benutzerordners auf dieses Plugin-Verzeichnis.
-3. Aktiviere die Erweiterung in den Programmeinstellungen und starte puddletag neu.
+1. Erstelle das Plugin-Verzeichnis (falls noch nicht vorhanden) und entpacke die ZIP-Datei direkt dorthin:
+```bash
+mkdir -p ~/.local/share/puddletag/plugins/
+unzip puddletag-music-sources.zip -d ~/.local/share/puddletag/plugins/
+```
+
+
+2. Öffne puddletag, gehe zu **Bearbeiten -> Einstellungen -> Plugins**, setze den Haken bei **Musixmatch Tag Source** und starte das Programm neu.
 
 ## Nutzung
 
