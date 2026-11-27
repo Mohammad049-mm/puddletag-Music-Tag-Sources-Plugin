@@ -25,10 +25,10 @@ git clone https://github.com
 cd puddletag-Music-Tag-Sources-Plugin
 ```
 
-2. Entpacke bei Bedarf die ZIP-Datei und starte das Setup:
+2. Entpacke bei Bedarf die ZIP-Datei :
 ```bash
 unzip puddletag-music-sources.zip
-chmod +x install.sh && ./install.sh
+
 ```
 
 3. Öffne puddletag, gehe zu **Bearbeiten -> Einstellungen -> Plugins** und setze den Haken bei **Musixmatch Tag Source** (dieser interne Name wird aktuell noch genutzt). Starte das Programm danach neu.
