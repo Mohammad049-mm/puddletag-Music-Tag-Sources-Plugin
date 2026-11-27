@@ -1,4 +1,4 @@
-# puddletag Music Tag Sources Plugin (YouTube Music, iTunes, Deezer & LRCLIB)
+# puddletag Music Tag Sources Plugin 
 
 Ein kostenloses Tag-Source-Plugin für **puddletag (2.5.0+)**, das Song-Metadaten, hochauflösende Album-Cover und Songtexte (Lyrics) aus vier verschiedenen Online-Quellen abruft – **komplett ohne API-Key und ohne Registrierung**.
 
