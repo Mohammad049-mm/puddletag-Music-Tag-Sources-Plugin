@@ -1,69 +1,49 @@
-# puddletag Music Tag Sources Plugin 
+# Music Tag Sources Plugin
 
-Ein kostenloses Tag-Source-Plugin für **puddletag (2.5.0+)**, das Song-Metadaten, hochauflösende Album-Cover und Songtexte (Lyrics) aus vier verschiedenen Online-Quellen abruft – **komplett ohne API-Key und ohne Registrierung**.
+Eine kostenlose Erweiterung für puddletag (ab Version 2.5.0). Sie lädt Song-Infos, Cover und Texte aus vier Online-Diensten herunter. Du brauchst dafür weder eine Anmeldung noch einen API-Schlüssel.
 
-## ✨ Enthaltene Quellen
+## Enthaltene Dienste
 
-1. **YouTube Music (Ohne Key)** – Findet weltweit fast jeden Song, auch seltene Uploads, Live-Versionen sowie internationale/arabische Titel (über Songtitel, Artist, Album oder Dateiname) inkl. Cover.
-2. **iTunes / Apple Music (Ohne Key)** – Liefert zuverlässige Metadaten (`Title`, `Artist`, `Album`, `Year`, `Genre`, `Track`) sowie `600x600`-Cover.
-3. **Deezer (Ohne Key)** – Breiter internationaler Musikkatalog inkl. Track-/Disc-Nummer und Cover.
-4. **LRCLIB (Metadaten + Lyrics ohne Key)** – Sucht Metadaten und schreibt vollständige Songtexte direkt in das Tag-Feld `unsyncedlyrics`.
+* **YouTube Music:** Findet fast jedes Lied inklusive Cover, auch Live-Aufnahmen und internationale Titel.
+* **iTunes:** Bietet verlässliche Basisdaten sowie Cover-Bilder in guter Auflösung.
+* **Deezer:** Ergänzt den Katalog um weitere internationale Tracks, Disk-Nummern und Bilder.
+* **LRCLIB:** Lädt komplette Songtexte herunter und speichert sie direkt in den Metadaten.
 
-### Besondere Funktionen
-* **Intelligente Suche:** Nutzt automatisch den Songtitel (`title`), kombiniert ihn mit `artist`/`album` oder greift bei komplett ungetaggten Dateien auf den bereinigten **Dateinamen** zurück.
-* **Kein API-Key nötig:** Alle vier Dienste funktionieren sofort nach der Installation ohne Konten oder Tokens.
-* **Portabel:** Alle benötigten Python-Bibliotheken (`requests`, `ytmusicapi`) sind direkt im Plugin-Ordner (`libs/`) gebündelt.
+## Besondere Funktionen
 
----
+* **Schlaue Suche:** Das Tool nutzt vorhandene Tags oder liest bei leeren Dateien einfach den Dateinamen aus.
+* **Sofort einsatzbereit:** Alle vier Quellen laufen direkt nach dem Einrichten ohne eigene Konten.
+* **Alles dabei:** Nötige Zusatzpakete wie `requests` und `ytmusicapi` liegen dem Download bereits bei.
 
-## 📦 Installation (Fedora / Linux Flatpak)
+## Einrichtung (Flatpak)
 
-Da puddletag 2.5.0 im Flatpak-Paket Benutzer-Plugins im Namespace `puddlestuff.plugins` ohne Pfad-Erweiterung nicht automatisch findet, übernimmt das beiliegende `install.sh`-Skript sowohl das Kopieren der Dateien als auch die Einrichtung von `usercustomize.py`.
+Das beiliegende Skript `install.sh` kopiert die Daten und richtet die Pfade für die Flatpak-Version automatisch ein.
 
-### 1. Repository klonen oder ZIP herunterladen
+1. Lade das Projekt herunter und wechsle in den richtigen Ordner:
 ```bash
-git clone https://github.com/Mohammad049-mm/puddletag-Music-Tag-Sources-Plugin.git
-cd puddletag-music-sources
+git clone https://github.com
+cd puddletag-Music-Tag-Sources-Plugin
 ```
-*(ZIP-Datei entpacken nach ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/.)*
 
-### 2. Plugin in puddletag aktivieren
-1. Starte **puddletag** (`flatpak run net.puddletag.puddletag`).
-2. Öffne **Bearbeiten -> Einstellungen -> Plugins** (*Edit -> Preferences -> Plugins*).
-3. Setze das Häkchen bei **Musixmatch Tag Source** und klicke auf **OK**.
-4. Starte **puddletag** einmal neu.
-
----
-
-## 🛠️ Manuelle Installation (Standard Linux-Installation / `dnf`)
-
-Falls puddletag nicht als Flatpak, sondern direkt über den Paketmanager (`sudo dnf install puddletag`) installiert wurde:
-~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/ 
-1. ZIP-Datei entpacken nach `~/.local/share/puddletag/plugins/`.
-
-   
-2. Prüfe mit `python3 -c "import site; print(site.getusersitepackages())"` deinen Benutzer-`site-packages`-Ordner und lege dort die `usercustomize.py` an, die `puddlestuff.plugins.` auf `~/.local/share/puddletag/plugins` verweist.
-3. Aktiviere das Plugin unter **Bearbeiten -> Einstellungen -> Plugins** und starte puddletag neu.
-
----
-
-## 🚀 Verwendung in puddletag
-
-1. Öffne das Panel **Tag Sources** (`Strg + T`).
-2. Wähle oben links unter **Source:** eine der vier neuen Quellen aus (z. B. **YouTube Music** oder **iTunes / Apple Music**).
-3. Markiere deine Audiodateien in der Liste (oder gib oben einen Suchbegriff ein) und klicke auf **Search**.
-4. Klicke auf den passenden Treffer in der Liste, prüfe die Vorschau (inkl. Cover im Artwork-Panel) und schreibe die Tags mit **Write** (`Strg + S`).
-
----
-
-## 📂 Projektstruktur
-
-```text
-puddletag-music-sources/
-├── install.sh              # Automatisches Setup für Flatpak
-├── README.md               # Dokumentation
-└── musixmatch/             # Plugin-Paket für puddletag
-    ├── __init__.py         # Tag-Sources (YouTube Music, iTunes, Deezer, LRCLIB)
-    ├── info                # Plugin-Metadaten für puddletag
-    └── libs/               # Gebündelte Abhängigkeiten (requests, ytmusicapi)
+2. Entpacke bei Bedarf die ZIP-Datei und starte das Setup:
+```bash
+unzip puddletag-music-sources.zip
+chmod +x install.sh && ./install.sh
 ```
+
+3. Öffne puddletag, gehe zu **Bearbeiten -> Einstellungen -> Plugins** und setze den Haken bei **Musixmatch Tag Source** (dieser interne Name wird aktuell noch genutzt). Starte das Programm danach neu.
+
+## Manuelle Einrichtung (Standard-Paket)
+
+Falls du puddletag direkt über deine Paketverwaltung installiert hast:
+
+1. Entpacke die Dateien in das Verzeichnis `~/.local/share/puddletag/plugins/`.
+2. Verweise in der Datei `usercustomize.py` deines Python-Benutzerordners auf dieses Plugin-Verzeichnis.
+3. Aktiviere die Erweiterung in den Programmeinstellungen und starte puddletag neu.
+
+## Nutzung
+
+1. Öffne das Fenster für Tag-Quellen über `Strg + T`.
+2. Wähle oben links einen der vier neuen Dienste aus.
+3. Markiere deine Musikdateien und klicke auf **Search**.
+4. Prüfe die gefundenen Daten und speichere sie mit `Strg + S`.
