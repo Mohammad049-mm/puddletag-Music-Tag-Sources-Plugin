@@ -17,7 +17,7 @@ Eine kostenlose Erweiterung für puddletag (ab Version 2.5.0). Sie lädt Song-In
 
 ## Einrichtung (Flatpak)
 
-Das beiliegende Skript `install.sh` kopiert die Daten und richtet die Pfade für die Flatpak-Version automatisch ein.
+
 
 1. Lade das Projekt herunter und wechsle in den richtigen Ordner:
 ```bash
