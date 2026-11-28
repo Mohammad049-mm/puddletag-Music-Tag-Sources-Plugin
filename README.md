@@ -23,7 +23,7 @@ Eine kostenlose Erweiterung für puddletag (ab Version 2.5.0). Sie lädt Song-In
 ```bash
 # 1. ZIP in den Flatpak-Plugin-Ordner entpacken
 mkdir -p ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins
-unzip ~/Downloads/puddletag-music-sources.zip -d ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/
+unzip ~/Downloads/Tag Source.zip -d ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/
 
 # 2. Python-Pfad-Brücke für puddletag 2.5.0 anlegen
 USER_SITE="\$HOME/.var/app/net.puddletag.puddletag/data/python/lib/python3.13/site-packages"
@@ -41,7 +41,7 @@ Falls du puddletag direkt über deine Paketverwaltung installiert hast:
 
 ```bash
 mkdir -p ~/.local/share/puddletag/plugins/
-unzip ~/Downloads/puddletag-music-sources.zip -d ~/.local/share/puddletag/plugins/
+unzip ~/Downloads/Tag Source.zip -d ~/.local/share/puddletag/plugins/
 ```
 
 2. Öffne puddletag, gehe zu **Bearbeiten -> Einstellungen -> Plugins**, setze den Haken bei **Musixmatch Tag Source** und starte das Programm neu.
