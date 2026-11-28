@@ -1,6 +1,6 @@
 # Music Tag Sources Plugin
 
-Eine kostenlose Erweiterung für puddletag (ab Version 2.5.0). Sie lädt Song-Infos, Cover und Texte aus vier Online-Diensten herunter. Du brauchst dafür weder keine Anmeldung noch einen API-Schlüssel.
+Eine kostenlose Erweiterung für puddletag (ab Version 2.5.0). Sie lädt Song-Infos, Cover und Texte aus vier Online-Diensten herunter. Du brauchst dafür weder keine Anmeldung noch keinen API-Schlüssel.
 
 ## Enthaltene Dienste
 
