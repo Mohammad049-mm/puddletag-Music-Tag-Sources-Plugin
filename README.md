@@ -25,7 +25,7 @@ cd puddletag-Music-Tag-Sources-Plugin
 
 # 1. ZIP in den Flatpak-Plugin-Ordner entpacken
 mkdir -p ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins
-unzip ~/Downloads/musixmatch-puddletag-plugin.zip -d ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/
+unzip ~/Downloads/puddletag-plugin.zip -d ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/
 
 # 2. Python-Pfad-Brücke für puddletag 2.5.0 anlegen
 USER_SITE="$HOME/.var/app/net.puddletag.puddletag/data/python/lib/python3.13/site-packages"
