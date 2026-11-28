@@ -148,7 +148,7 @@ echo "import os, sys; sys.path.append('/app/lib/python3.13/site-packages'); impo
 ```
 
 3. Öffne puddletag und gehe oben im Menü auf **Bearbeiten (Edit) -> Einstellungen -> Plugins**.
-4. Setze in der Liste den Haken beim neuen Plugin **Musixmatch Tag Source** (dieser interne Name wird aktuell noch genutzt) und bestätige mit **OK**.
+4. Setze in der Liste den Haken beim neuen Plugin ** Tag Source** (dieser interne Name wird aktuell noch genutzt) und bestätige mit **OK**.
 5. **Starte puddletag anschließend komplett neu**, damit die neuen Tag-Quellen geladen werden.
 
 ## Einrichtung (Standard-Paket)
