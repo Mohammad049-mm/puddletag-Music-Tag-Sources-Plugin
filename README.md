@@ -23,10 +23,14 @@ git clone https://github.com
 cd puddletag-Music-Tag-Sources-Plugin
 ```
 
-2. Erstelle das Flatpak-Plugin-Verzeichnis (falls noch nicht vorhanden) und entpacke die ZIP-Datei direkt dorthin:
-```bash
-mkdir -p ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/
-unzip puddletag-music-sources.zip -d ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/
+# 1. ZIP in den Flatpak-Plugin-Ordner entpacken
+mkdir -p ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins
+unzip ~/Downloads/musixmatch-puddletag-plugin.zip -d ~/.var/app/net.puddletag.puddletag/data/puddletag/plugins/
+
+# 2. Python-Pfad-Brücke für puddletag 2.5.0 anlegen
+USER_SITE="$HOME/.var/app/net.puddletag.puddletag/data/python/lib/python3.13/site-packages"
+mkdir -p "$USER_SITE"
+echo "import os, sys; sys.path.append('/app/lib/python3.13/site-packages'); import puddlestuff.plugins; puddlestuff.plugins.__path__.append(os.path.expanduser('~/.var/app/net.puddletag.puddletag/data/puddletag/plugins'))" > "$USER_SITE/puddletag_plugins.pth"
 ```
 
 3. Öffne puddletag, gehe zu **Bearbeiten -> Einstellungen -> Plugins** und setze den Haken bei **Musixmatch Tag Source** (dieser interne Name wird aktuell noch genutzt). Starte das Programm danach neu.
